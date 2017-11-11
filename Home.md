@@ -1,1 +1,1 @@
-Margarine's information can be found here: 
+Welcome to Margarine's Github wiki page. Here you can find information on him, from self-hosting to general FAQs.
