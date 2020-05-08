@@ -31,8 +31,6 @@ For any issues relating to a self-hosted instance of Margarine, the user must se
 
 If for any reason Margarine needs to store more data, these terms may change with notice to reflect the state of the project. These changes will always be noted in the patch notes of each release and it is up to the user to see for themselves what has changed between releases. If there are any questions about recent changes, the user may contact the developer through the information in the contact section.
 
-The developer of Margarine does not knowingly know of any stored data of users under the age of 13. If a user under the age of 13 is found with data on Margarine, the data will be deleted and the user will be reported to Discord.
-
 The developer of Margarine does not knowingly store any data of users under the age of 13 nor of any user who's account has been deleted. If data on a user with either of the items mentioned exist within Margarine, the data will be deleted.
 
 **Agreement:**
