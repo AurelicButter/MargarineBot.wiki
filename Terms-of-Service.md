@@ -2,7 +2,9 @@ The agreements for the users of Margarine and the maintainers of the instance of
 
 **Last Updated:** 1 May 2020
 
-**Usage:**
+***
+
+<h2>Usage</h2>
 By using Margarine, users agree to have their information usable and manipulated for improving and general use of Margarine. Any data collected will be collected anonymously and, in most cases, not stored.
 
 There are two stages of data agreement in which users can interact with Margarine. 
@@ -15,7 +17,9 @@ All credits, reputation points, inventory items, etc... that are used within Mar
 
 Users are asked to make reports about any issues or feedback within Margarine through its report command. This does not require any permission from the user as none of the report data is stored outside of Discord.
 
-**Data Requests and Removal:**
+***
+
+<h2>Data Requests and Removal</h2>
 
 Any users may contact the developer for their data on Margarine at any time using the contact information defined in the contact section. The user's information will be sent to them after validation and in a way that is convenient for both parties. After the data has been received, the developer will make sure the sent file is deleted 48-72 hours laters. Any data received is up to the user's discretion and the developer is no longer responsible for said data after file deletion.
 
@@ -23,20 +27,28 @@ If a user requests for their user profile to be deleted, they may either use the
 
 For self-hosted versions of Margarine, users must send their requests to the person hosting the instance instead of the developer.
 
-**Self-Hosting**
+***
+
+<h2>Self-Hosting</h2>
 
 For any issues relating to a self-hosted instance of Margarine, the user must send their requests to the person responsible for the self-hosting. The developer is not responsible for any misuse conducted by the self-hosted instances of the program. However, if general questions about Margarine do arise, please see the Contact section of the terms for information on how to get in touch.
 
-**Disclaimer:**
+***
+
+<h2>Disclaimer</h2>
 
 If for any reason Margarine needs to store more data, these terms may change with notice to reflect the state of the project. These changes will always be noted in the patch notes of each release and it is up to the user to see for themselves what has changed between releases. If there are any questions about recent changes, the user may contact the developer through the information in the contact section.
 
 The developer of Margarine does not knowingly store any data of users under the age of 13 nor of any user who's account has been deleted. If data on a user with either of the items mentioned exist within Margarine, the data will be deleted.
 
-**Agreement:**
+***
+
+<h2>Agreement</h2>
 
 Users are aware and agree to the following terms defined above. They are also aware that changes in the Terms of Service will be announced in the patch notes for each release. 
 
-**Contact:**
+***
+
+<h2>Contact</h2>
 
 For any questions, complaints, etc... either contact me via my [Discord server](https://discord.gg/TJJ6KGd) in #margarine-bot or send me an email at <a href="mailto:katsurinstudios@protonmail.ch">katsurinstudios@protonmail.ch</a>.
