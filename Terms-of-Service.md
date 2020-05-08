@@ -5,6 +5,7 @@ The agreements for the users of Margarine and the maintainers of the instance of
 ***
 
 <h2>Usage</h2>
+
 By using Margarine, users agree to have their information usable and manipulated for improving and general use of Margarine. Any data collected will be collected anonymously and, in most cases, not stored.
 
 There are two stages of data agreement in which users can interact with Margarine. 
