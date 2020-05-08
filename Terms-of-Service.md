@@ -1,4 +1,3 @@
-<h1>Margarine's Terms of Service</h1>
 The agreements for the users of Margarine and the maintainers of the instance of Margarine.
 
 **Last Updated:** 1 May 2020
