@@ -1,1 +1,1 @@
-Welcome to Margarine's Github wiki page. Here you can find information on him, from self-hosting to general FAQs.
+Welcome to Margarine's Github wiki page. I'm hoping to fill this wiki with some general self-hosting advice, further documentation as to how Margarine works, and other miscellaneous things that would be useful to document. 
