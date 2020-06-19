@@ -32,4 +32,5 @@ INSERT INTO fishing (userID) VALUES ((SELECT Value FROM variables WHERE Name="us
 INSERT INTO harvest (userID) VALUES ((SELECT Value FROM variables WHERE Name="userID"));
 INSERT INTO product (userID) VALUES ((SELECT Value FROM variables WHERE Name="userID"));
 
-DROP table variables;```
+DROP table variables;
+```
